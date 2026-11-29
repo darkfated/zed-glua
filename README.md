@@ -2,7 +2,7 @@
 
 This Zed extension provides **GLua support** by configuring [Lua Language Server](https://github.com/LuaLS/lua-language-server) with the automatically downloaded [Garry's Mod API](https://github.com/luttje/glua-api-snippets).
 
-## 📦 Installation
+## Installation
 
 To install the extension, clone this repository and install it as a dev extension using `zed: install dev extension` (Ctrl+Shift+P).
 
@@ -23,7 +23,7 @@ https://github.com/user-attachments/assets/a8f1becb-a7f3-4b63-998a-a5239c2e6286
 > winget install Rustlang.Rustup
 > ```
 
-## 🔧 Configuration
+## Configuration
 
 This extension can be configured via your Zed `settings.json`. The default configuration:
 
@@ -77,6 +77,6 @@ To fix this, make GLua the default language for `.lua` files by adding the follo
 
 After installing the extension, restart Zed if the language server or API definitions are not loaded.
 
-## 🔐 License
+## License
 
 [GPL-3.0](LICENSE) © 2026 darkfated
